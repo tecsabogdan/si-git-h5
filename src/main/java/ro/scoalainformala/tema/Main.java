@@ -5,6 +5,7 @@ public class Main {
 
         System.out.println("Hello and welcome!");
         System.out.println("Let's count to 5:");
+        System.out.println("-------------------");
 
 
         for (int i = 1; i <= 5; i++) {
